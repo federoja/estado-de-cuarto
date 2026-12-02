@@ -6,9 +6,7 @@
 <title>Estado de Cuarto – D.U.O.F. Junín</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0f2a4a">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<!-- Se abre como pestaña de Safari/Chrome (no como "app" a pantalla completa): así las descargas de Word, PDF y Excel funcionan y se puede volver atrás. -->
 <meta name="apple-mobile-web-app-title" content="Estado de Cuarto">
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -17,7 +15,7 @@
   /* La página de entrada solo muestra el programa de Apps Script ocupando toda la pantalla.
      El fondo es azul marino: si el celular desplaza la pantalla al abrir el teclado, se ve azul y no blanco. */
   html,body{margin:0;height:100%;background:#0f2a4a;overflow:hidden;overscroll-behavior:none}
-  body{position:fixed;inset:0;padding:env(safe-area-inset-top) 0 0}
+  body{position:fixed;inset:0;height:100%;height:100dvh}
   iframe{display:block;border:0;width:100%;height:100%;background:#0f2a4a}
   #cargando{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;
     font:600 16px "Segoe UI",Arial,sans-serif;pointer-events:none;transition:opacity .3s}
